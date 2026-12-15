@@ -1,4 +1,4 @@
-# Global Undernourishment Analysis and Visualixzation
+# Global Undernourishment Analysis and Visualization
 
 A Jupyter Notebook project that scrapes country-level undernourishment statistics from Worldometer using `requests`, `BeautifulSoup`, and `lxml`, exports the dataset to `undernourishment.csv`, cleans numeric and percentage columns using Pandas and `map()`/`lambda`, and builds interactive visualizations with `plotly.graph_objects`.
 
